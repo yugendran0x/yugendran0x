@@ -34,5 +34,6 @@ TryHackMe, INE Skill Dive, Pentest Garage and CTF challenges.
 - LinkedIn: https://www.linkedin.com/in/yugendran-nagarajan
 - TryHackMe: https://tryhackme.com/p/YUGIJACK
 - Email: yugendran.llb@gmail.com
+- Portfolio: https://yugendran0x.github.io/portfolio/
 
 Currently looking for entry-level penetration testing / VAPT opportunities.
